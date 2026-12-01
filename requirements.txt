@@ -1,0 +1,11 @@
+streamlit==1.56.0
+opencv-python-headless==4.11.0.86
+Pillow==11.1.0
+numpy==2.2.6
+easyocr==1.7.2
+torch==2.6.0
+torchvision==0.21.0
+PyMuPDF==1.25.5
+fpdf2==2.8.9
+pandas==2.2.3
+pytest==8.4.2
